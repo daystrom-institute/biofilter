@@ -1,0 +1,20 @@
+{
+  "name": "biofilter",
+  "version": "2.0.1",
+  "description": "MCP server bridging static analysis tools (SARIF) for AI agent consumption. Provides sast_tools, sast_run, sast_summary, and sast_findings tools.",
+  "author": {
+    "name": "daystrom-institute"
+  },
+  "repository": "https://github.com/daystrom-institute/biofilter",
+  "license": "MIT",
+  "keywords": [
+    "sast",
+    "static-analysis",
+    "sarif",
+    "code-quality",
+    "mcp",
+    "review"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json"
+}
